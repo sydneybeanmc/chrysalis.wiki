@@ -5,5 +5,5 @@
 
 ## Mod Features
 
-* [Custom Tags](https://github.com/Sydokiddo/auditory/wiki/Tags)
-* [Utility Features](https://github.com/Sydokiddo/auditory/wiki/Utility-Features)
+* [Custom Tags](https://github.com/Sydokiddo/chrysalis/wiki/Tags)
+* [Utility Features](https://github.com/Sydokiddo/chrysalis/wiki/Utility-Features)
