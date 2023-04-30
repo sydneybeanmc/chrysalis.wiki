@@ -1,5 +1,14 @@
 Chrysalis has variety of built-in utilities to help assist with mod development, registries, and general technical things!
 
+## Templates
+
+Particle Types:
+
+- FadingTrailParticle
+- GlowingSporeParticle
+- GlowingSuspendedTownParticle
+- RotatingFallingParticle
+
 ## Accessors
 
 **- ActivityAccessor**
