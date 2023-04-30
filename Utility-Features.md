@@ -1,0 +1,63 @@
+Chrysalis has variety of built-in utilities to help assist with mod development, registries, and general technical things!
+
+## Accessors
+
+**- ActivityAccessor**
+
+_(Accesses Activity.class for mob activities.)_
+
+**- BrewingRecipeRegistryMixin**
+
+_(Allows for easier registering of Potion brewing recipes.)_
+
+**- MemoryModuleAccessor**
+
+_(Accesses MemoryModuleType.class for mob memory modules.)_
+
+**- RenderSystemAccessor**
+
+_(Accesses RenderSystem.class for rendering related things.)_
+
+**- SensorTypeAccessor**
+
+_(Accesses SensorType.class for mob AI sensors.)_
+
+**- SimpleParticleTypeAccessor**
+
+_(Accesses SimpleParticleType.class to assist with registering custom particles.)_
+
+## Technical
+
+**- Uncapped Main Menu Framerate Limit**
+
+_(The main menu's framerate is now tied to the player's set framerate limit in the settings rather than a hardcoded 60 FPS limit.)_
+
+**- Screenshot to Clipboard**
+
+_(Screenshots taken in-game are now automatically copied to the clipboard for easy sharing.)_
+
+**- Fixed Rain Rendering in the Nether and the End**
+
+_(Rain will no longer render in the Nether and End for a split second when teleporting.)_
+
+**- Mobs Affected by Blindness**
+
+_(Mobs are now properly affected by the Blindness status effect, which reduces their visibility percentage depending on the level of the effect.)_
+
+## Developer Utility Items
+
+**- Heal Item**
+
+_(When right-clicked with the item, the player's health will be set to the max value if not already on the max value.)_
+
+**- Fill Hunger Item**
+
+_(When right-clicked with the item, the player's hunger bar will be filled up to the max value if not already on the max value.)_
+
+**- Teleport to Spawnpoint Item**
+
+_(When right-clicked with the item, the player will be teleported to their spawnpoint if they have an existing spawnpoint.)_
+
+- Kill Wand Item
+
+_(Any mob that is hit with the Kill Wand will be instantly killed.)_
