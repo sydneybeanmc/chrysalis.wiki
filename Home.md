@@ -1,4 +1,4 @@
-![github_icon](images/mod_icon.png)
+![github_icon](https://i.imgur.com/d93AHLh.png)
 
 ## **About Chrysalis**
 
