@@ -1,0 +1,113 @@
+Chrysalis has a wide variety of tags to help assist with compatibility as well as opening up a lot of features from the base game into an easily-customizable format!
+
+## Item Tags
+
+**- duplicates_allays**
+
+_(Allays can be interacted with any items in this tag while a Jukebox is playing to duplicate them.)_
+
+**- elytra**
+
+_(Any equippable items in this tag count as Elytra items.)_
+
+**- filled_bottles**
+
+_(Any items in this tag are considered as Glass Bottles that have fluids in them.)_
+
+**- filled_buckets**
+
+_(Any items in this tag are considered as Buckets that are not empty and contain any fluid or mob.)_
+
+**- piglin_bartering_items**
+
+_(Any items in this tag can be given to Piglins to barter with them.)_
+
+**- piglin_pacifying_armor**
+
+_(Any equippable items in this tag count as armor that makes nearby Piglins neutral.)_
+
+**- seeds**
+
+_(Any items in this tag can be fed to Chickens or Parrots.)_
+
+**- soul_sand_blocks**
+
+_(Any items in this tag are automatically added to the soul_fire_base_blocks item tag.)_
+
+**- teleporting_foods**
+
+_(Any consumable items that teleport the user when eaten.)_
+
+**- immune_to_damage**
+
+_(Any items in this tag will automatically be immune to most damage sources, not counting damage sources that bypass invulnerability.)_
+
+## Block Tags
+
+**- amethyst_blocks**
+
+_(Any blocks that are related to Amethyst.)_
+
+**- base_stone_end**
+
+_(Any of the base stone blocks that the End dimension uses in its terrain.)_
+
+**- chorus_plant_can_grow_on**
+
+_(Any blocks that Chorus Plants and Chorus Flowers may be placed on and grown on.)_
+
+**- containers**
+
+_(Any block that counts as a container for storing items.)_
+
+**- end_crystal_base_blocks**
+
+_(Any block that End Crystals may be placed on.)_
+
+**- entities_should_walk_around**
+
+_(Entities will pathfind around any blocks in this tag.)_
+
+**- flying_mob_unsafe_to_land_on**
+
+_(Flying mobs that are able to land will avoid landing on any blocks in this tag.)_
+
+**- mined_faster_with_swords**
+
+_(Any blocks in this tag will be mined faster with Swords.)_
+
+**- nether_portal_base_blocks**
+
+_(Any blocks in this tag can be used to make the frames of Nether Portals.)_
+
+**- soul_sand_blocks**
+
+_(Any block in this tag is automatically added to the soul_fire_base_blocks, soul_speed_blocks, and wither_summon_base_blocks tags.)_
+
+**- unsafe_blocks**
+
+_(Any block in this tag is considered as a hazardous block.)_
+
+## Entity Tags
+
+**- attackable_non_living_entities**
+
+_(Entities in this tag are considered as non-living entities that are able to be damaged in any capacity by players.)_
+
+**- cannot_ride_boats**
+
+_(Any mobs in this tag will not mount Boats when near them.)_
+
+**- ender_related_mobs**
+
+_(Any mob in this tag is related to Endermen and Endermites and their properties.)_
+
+**- is_vehicle**
+
+_(Any entity in this tag is considered as a vehicle.)_
+
+## Biome Tags
+
+**- without_mob_spawns**
+
+_(Biomes in this tag are considered as biomes in which most mobs will not spawn. Defaults to mushroom_fields and deep_dark.)_
