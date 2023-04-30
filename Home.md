@@ -8,4 +8,4 @@ Chrysalis is a small library mod for [Fabric](https://fabricmc.net) 1.19.4 with 
 
 Chrysalis can be downloaded from these sources:
 
-* (Come back later!)
+* [Modrinth](https://modrinth.com/mod/chrysalis)
