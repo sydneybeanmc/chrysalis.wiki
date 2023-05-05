@@ -42,6 +42,18 @@ _(Any consumable items that teleport the user when eaten.)_
 
 _(Any items in this tag will automatically be immune to most damage sources, not counting damage sources that bypass invulnerability.)_
 
+**- immune_to_despawning**
+
+_(Any items in this tag will never despawn.)_
+
+**- immune_to_explosions**
+
+_(Any items in this tag will be immune to explosion damage sources.)_
+
+**- increased_despawn_time**
+
+_(Any items in this tag will take 10 minutes to despawn instead of the usual 5 minutes.)_
+
 ## Block Tags
 
 **- amethyst_blocks**
