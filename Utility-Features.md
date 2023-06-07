@@ -15,7 +15,7 @@ Items:
 - ModSmithingTemplateItem
 - MobInEmptyBucketItem
 
-Registry Helpers (Located in RegistryHelpers class.):
+Registry Helpers: (Located in RegistryHelpers class.)
 
 - registerBasePotionRecipe
 - registerLongPotionRecipe
