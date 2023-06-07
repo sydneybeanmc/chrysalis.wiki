@@ -9,6 +9,31 @@ Particle Types:
 - GlowingSuspendedTownParticle
 - RotatingFallingParticle
 
+Items:
+
+- EnchantmentGlintItem
+- ModSmithingTemplateItem
+- MobInEmptyBucketItem
+
+Registry Helpers: (Located in RegistryHelpers class.)
+
+- registerBasePotionRecipe
+- registerLongPotionRecipe
+- registerStrongPotionRecipe
+- registerInvertedPotionRecipe
+
+- registerStoneButton
+- registerWoodenButton
+- registerLeaves
+- registerLog
+- registerFireProofLog
+
+- registerCustomLootTable
+
+Misc:
+
+- addInstrumentItem (Located in the CreativeTabHelper class, this assists with adding a new instrument and its variants to any Creative Mode tabs.)
+
 ## Accessors
 
 **- ActivityAccessor**
