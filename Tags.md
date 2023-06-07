@@ -54,6 +54,22 @@ _(Any items in this tag will be immune to explosion damage sources.)_
 
 _(Any items in this tag will take 10 minutes to despawn instead of the usual 5 minutes.)_
 
+**- instruments**
+
+_(Items in this tag are classified as instruments. By default, Goat Horns are in this tag.)_
+
+**- repairs_iron_golems**
+
+_(Items in this tag can be right-clicked onto damaged Iron Golems to heal them.)_
+
+**- glass**
+
+_(Items in this tag are considered as Glass Block items.)_
+
+**- glass_panes**
+
+_(Items in this tag are considered as Glass Pane items.)_
+
 ## Block Tags
 
 **- amethyst_blocks**
@@ -100,6 +116,18 @@ _(Any block in this tag is automatically added to the soul_fire_base_blocks, sou
 
 _(Any block in this tag is considered as a hazardous block.)_
 
+**- glass**
+
+_(Any block in this tag is considered as a Glass block.)_
+
+**- glass_panes**
+
+_(Any block in this tag is considered as a Glass Pane block.)_
+
+**- turtle_eggs_can_hatch_on**
+
+_(Turtle Eggs will be able to hatch on any blocks in this tag and Turtles will also be able to lay their eggs on any blocks in this tag.)_
+
 ## Entity Tags
 
 **- attackable_non_living_entities**
@@ -110,9 +138,29 @@ _(Entities in this tag are considered as non-living entities that are able to be
 
 _(Any mobs in this tag will not mount Boats when near them.)_
 
-**- ender_related_mobs**
+**- ender**
 
 _(Any mob in this tag is related to Endermen and Endermites and their properties.)_
+
+**- aquatic**
+
+_(Any mob in this considered as a part of the Aquatic family of mobs.)_
+
+**- arthropods**
+
+_(Any mob in this considered as a part of the Arthropod family of mobs.)_
+
+**- illagers**
+
+_(Any mob in this considered as a part of the Illager family of mobs.)_
+
+**- piglins**
+
+_(Any mob in this considered as a part of the Piglin family of mobs.)_
+
+**- undead**
+
+_(Any mob in this considered as a part of the Undead family of mobs.)_
 
 **- is_vehicle**
 
