@@ -2,10 +2,10 @@
 
 ## **About Chrysalis**
 
-Chrysalis is a small library mod for [Fabric](https://fabricmc.net) 1.20 with built-in features to assist with mod development and make modding more accessible for developers!
+Chrysalis is a small library mod for [Fabric](https://fabricmc.net) 1.20.1 with built-in features to assist with mod development and make modding more accessible for developers!
 
 ## **Download**
 
 Chrysalis can be downloaded from these sources:
 
-* [Modrinth](https://modrinth.com/mod/chrysalis) [Current Version: 0.0.6]
+* [Modrinth](https://modrinth.com/mod/chrysalis) [Current Version: 0.0.7]
