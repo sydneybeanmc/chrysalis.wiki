@@ -62,6 +62,10 @@ _(Accesses SimpleParticleType.class to assist with registering custom particles.
 
 ## Technical
 
+**- Custom Emissive Textures**
+
+_(With the help of a core shader in a built-in resource pack, any textures with a transparency of 252 will render as emissive textures in-game.)_
+
 **- Uncapped Main Menu Framerate Limit**
 
 _(The main menu's framerate is now tied to the player's set framerate limit in the settings rather than a hardcoded 60 FPS limit.)_
