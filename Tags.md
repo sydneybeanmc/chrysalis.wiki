@@ -70,6 +70,14 @@ _(Items in this tag are considered as Glass Block items.)_
 
 _(Items in this tag are considered as Glass Pane items.)_
 
+**- poisons_parrots**
+
+_(Any items in this tag will poison and kill Parrots when fed to them.)_
+
+**- disc_fragments**
+
+_(Items in this tag are considered as Disc Fragment items.)_
+
 ## Block Tags
 
 **- amethyst_blocks**
