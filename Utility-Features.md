@@ -82,6 +82,20 @@ _(Rain will no longer render in the Nether and End for a split second when telep
 
 _(Mobs are now properly affected by the Blindness status effect, which reduces their visibility percentage depending on the level of the effect.)_
 
+## Custom Damage Types
+
+**- mob_attack_bypasses_armor**
+
+_(If a mob deals damage using this damage source, the damage will be able to bypass any armor the target is wearing.)_
+
+**- mob_attack_bypasses_enchantments**
+
+_(If a mob deals damage using this damage source, the damage will be able to bypass any protection-based enchantments.)_
+
+**- mob_attack_bypasses_shield**
+
+_(If a mob deals damage using this damage source, the damage will be able to bypass shields.)_
+
 ## Developer Utility Items
 
 **- Heal Item**
