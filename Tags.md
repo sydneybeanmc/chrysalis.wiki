@@ -50,6 +50,10 @@ _(Any items in this tag will never despawn.)_
 
 _(Any items in this tag will be immune to explosion damage sources.)_
 
+**- immune_to_fire**
+
+_(Any items in this tag will be immune to fire damage sources.)_
+
 **- increased_despawn_time**
 
 _(Any items in this tag will take 10 minutes to despawn instead of the usual 5 minutes.)_
