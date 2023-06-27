@@ -18,6 +18,10 @@ _(Any items in this tag are considered as Glass Bottles that have fluids in them
 
 _(Any items in this tag are considered as Buckets that are not empty and contain any fluid or mob.)_
 
+**- filled_bowls**
+
+_(Any items in this tag are considered as Bowls that have food in them.)_
+
 **- piglin_bartering_items**
 
 _(Any items in this tag can be given to Piglins to barter with them.)_
@@ -82,6 +86,10 @@ _(Any items in this tag will poison and kill Parrots when fed to them.)_
 
 _(Items in this tag are considered as Disc Fragment items.)_
 
+**- heads**
+
+_(Items in this tag are considered as mob heads.)_
+
 ## Block Tags
 
 **- amethyst_blocks**
@@ -139,6 +147,10 @@ _(Any block in this tag is considered as a Glass Pane block.)_
 **- turtle_eggs_can_hatch_on**
 
 _(Turtle Eggs will be able to hatch on any blocks in this tag and Turtles will also be able to lay their eggs on any blocks in this tag.)_
+
+**- heads**
+
+_(Any blocks in this tag are considered as mob heads.)_
 
 ## Entity Tags
 
