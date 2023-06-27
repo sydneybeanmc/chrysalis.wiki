@@ -168,23 +168,31 @@ _(Any mob in this tag is related to Endermen and Endermites and their properties
 
 **- aquatic**
 
-_(Any mob in this considered as a part of the Aquatic family of mobs.)_
+_(Any mob in this tag is considered as a part of the Aquatic family of mobs.)_
 
 **- arthropods**
 
-_(Any mob in this considered as a part of the Arthropod family of mobs.)_
+_(Any mob in this tag is considered as a part of the Arthropod family of mobs.)_
+
+**- villagers**
+
+_(Any mob in this tag is considered as a part of the Villager family of mobs, which includes Villagers and Wandering Traders by default.)_
 
 **- illagers**
 
-_(Any mob in this considered as a part of the Illager family of mobs.)_
+_(Any mob in this tag is considered as a part of the Illager family of mobs.)_
 
 **- piglins**
 
-_(Any mob in this considered as a part of the Piglin family of mobs.)_
+_(Any mob in this tag is considered as a part of the Piglin family of mobs.)_
 
 **- undead**
 
-_(Any mob in this considered as a part of the Undead family of mobs.)_
+_(Any mob in this tag is considered as a part of the Undead family of mobs.)_
+
+**- slimes**
+
+_(Any mob in this tag is considered as a part of the Slime family of mobs, which includes Slimes and Magma Cubes by default.)_
 
 **- is_vehicle**
 
