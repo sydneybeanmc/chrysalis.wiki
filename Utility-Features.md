@@ -82,6 +82,14 @@ _(Rain will no longer render in the Nether and End for a split second when telep
 
 _(Mobs are now properly affected by the Blindness status effect, which reduces their visibility percentage depending on the level of the effect.)_
 
+**- More Mob Griefing Gamerules**
+
+_(The mobGriefing gamerule has been split into four different gamerules for more control over the actions of mobs in your world. These gamerules consist of mobGriefing, passiveGriefing, dragonGriefing, and witherGriefing.)_
+
+**- Vanilla Dimension Translation Strings**
+
+_(In Chrysalis's language file, there are now translation strings for all three of vanilla Minecraft's dimensions.)_
+
 ## Custom Damage Types
 
 **- mob_attack_bypasses_armor**
