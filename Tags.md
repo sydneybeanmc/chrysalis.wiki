@@ -94,6 +94,14 @@ _(Items in this tag are classified as instruments. By default, Goat Horns are in
 
 _(Items in this tag can be right-clicked onto damaged Iron Golems to heal them.)_
 
+**- tnt_igniters**
+
+_(Items in this tag can be right-clicked on TNT blocks to ignite them.)_
+
+**- charges_respawn_anchors**
+
+_(Items in this tag can be right-clicked on Respawn Anchors to charge them.)_
+
 **- glass**
 
 _(Items in this tag are considered as Glass Block items.)_
@@ -171,6 +179,10 @@ _(Any of the base stone blocks that the End dimension uses in its terrain.)_
 **- chorus_plant_can_grow_on**
 
 _(Any blocks that Chorus Plants and Chorus Flowers may be placed on and grown on.)_
+
+**- nether_wart_can_grow_on**
+
+_(Any blocks that Nether Warts may be placed on and grown on.)_
 
 **- containers**
 
