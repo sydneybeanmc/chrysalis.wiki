@@ -6,9 +6,29 @@ Chrysalis has a wide variety of tags to help assist with compatibility as well a
 
 _(Allays can be interacted with any items in this tag while a Jukebox is playing to duplicate them.)_
 
+**- helmets**
+
+_(Any equippable items in this tag count as Helmet items.)_
+
+**- chestplates**
+
+_(Any equippable items in this tag count as Chestplate items.)_
+
+**- leggings**
+
+_(Any equippable items in this tag count as Leggings items.)_
+
+**- boots**
+
+_(Any equippable items in this tag count as Boots items.)_
+
 **- elytra**
 
 _(Any equippable items in this tag count as Elytra items.)_
+
+**- horse_armor**
+
+_(Any equippable items in this tag count as Horse Armor items.)_
 
 **- filled_bottles**
 
@@ -29,6 +49,10 @@ _(Any items in this tag can be given to Piglins to barter with them.)_
 **- piglin_pacifying_armor**
 
 _(Any equippable items in this tag count as armor that makes nearby Piglins neutral.)_
+
+**- protects_against_endermen**
+
+_(Any equippable items in this tag will prevent Endermen from aggroing against players looking at them while worn.)_
 
 **- seeds**
 
@@ -90,6 +114,50 @@ _(Items in this tag are considered as Disc Fragment items.)_
 
 _(Items in this tag are considered as mob heads.)_
 
+**- concrete**
+
+_(Items in this tag are considered as Concrete block items.)_
+
+**- concrete_powder**
+
+_(Items in this tag are considered as Concrete Powder block items.)_
+
+**- torches**
+
+_(Items in this tag are considered as Torch items.)_
+
+**- lanterns**
+
+_(Items in this tag are considered as Lantern items.)_
+
+**- copper_blocks**
+
+_(Items in this tag are considered as Copper Block items.)_
+
+**- glazed_terracotta**
+
+_(Items in this tag are considered as Glazed Terracotta block items.)_
+
+**- dusts**
+
+_(Items in this tag are considered as dust items.)_
+
+**- ingots**
+
+_(Items in this tag are considered as ingot items.)_
+
+**- nuggets**
+
+_(Items in this tag are considered as nugget items.)_
+
+**- meats**
+
+_(Items in this tag are considered as meat-type food items.)_
+
+**- furnaces**
+
+_(Items in this tag are considered as Furnace block items, with Furnaces, Blast Furnaces, and Smokers in the tag by default.)_
+
 ## Block Tags
 
 **- amethyst_blocks**
@@ -120,9 +188,13 @@ _(Entities will pathfind around any blocks in this tag.)_
 
 _(Flying mobs that are able to land will avoid landing on any blocks in this tag.)_
 
-**- mined_faster_with_swords**
+**- mineable/sword**
 
 _(Any blocks in this tag will be mined faster with Swords.)_
+
+**- mineable/shears**
+
+_(Any blocks in this tag will be mined faster with Shears.)_
 
 **- nether_portal_base_blocks**
 
@@ -151,6 +223,34 @@ _(Turtle Eggs will be able to hatch on any blocks in this tag and Turtles will a
 **- heads**
 
 _(Any blocks in this tag are considered as mob heads.)_
+
+**- concrete**
+
+_(Any blocks in this tag are considered as Concrete blocks.)_
+
+**- concrete_powder**
+
+_(Any blocks in this tag are considered as Concrete Powder blocks.)_
+
+**- copper_blocks**
+
+_(Any blocks in this tag are considered as Copper Blocks.)_
+
+**- furnaces**
+
+_(Any blocks in this tag are considered as Furnace blocks, with Furnaces, Blast Furnaces, and Smokers in the tag by default.)_
+
+**- glazed_terracotta**
+
+_(Any blocks in this tag are considered as Glazed Terracotta blocks.)_
+
+**- torches**
+
+_(Any blocks in this tag are considered as Torch blocks.)_
+
+**- lanterns**
+
+_(Any blocks in this tag are considered as Lantern blocks.)_
 
 ## Entity Tags
 
