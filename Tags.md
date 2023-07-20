@@ -264,6 +264,10 @@ _(Any blocks in this tag are considered as Torch blocks.)_
 
 _(Any blocks in this tag are considered as Lantern blocks.)_
 
+**- allows_beacon_beam_passthrough**
+
+_(Any blocks in this tag will not block off Beacon beams and allow them to pass through.)_
+
 ## Entity Tags
 
 **- attackable_non_living_entities**
