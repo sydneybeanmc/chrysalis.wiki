@@ -13,7 +13,15 @@ Items:
 
 - EnchantmentGlintItem
 - ModSmithingTemplateItem
-- MobInEmptyBucketItem
+- MobInContainerItem
+- MobInGlassBottleItem
+- MobInPowderSnowBucketItem
+
+Models:
+
+- Template models for creating Wall blocks with custom UVs.
+- Template models for creating Button blocks with custom UVs.
+- Template models for creating Petal blocks without the stem being tinted to the biome color.
 
 Registry Helpers: (Located in RegistryHelpers class.)
 
@@ -82,9 +90,21 @@ _(Rain will no longer render in the Nether and End for a split second when telep
 
 _(Mobs are now properly affected by the Blindness status effect, which reduces their visibility percentage depending on the level of the effect.)_
 
+**- More Versatile Bucketable Mob Utilities** 
+
+_(The ContainerMob class allows for mobs that integrate it to be picked up in empty Buckets, Lava Buckets, Powder Snow Buckets, and empty Glass Bottles.)_
+
 **- More Mob Griefing Gamerules**
 
 _(The mobGriefing gamerule has been split into four different gamerules for more control over the actions of mobs in your world. These gamerules consist of mobGriefing, passiveGriefing, dragonGriefing, and witherGriefing.)_
+
+**- Explosion Item Decay Gamerule**
+
+_(There is now a new gamerule titled explosionItemDecay, which determines if item entities are destroyed by explosions. By default, this is set to true.)_
+
+**- Hybrid Walking/Flying Mob Move Control**
+
+_(A general move control for mobs that are able to both walk and fly, making switching between the two states much easier.)_
 
 **- Vanilla Dimension Translation Strings**
 
