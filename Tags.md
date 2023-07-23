@@ -268,6 +268,10 @@ _(Any blocks in this tag are considered as Lantern blocks.)_
 
 _(Any blocks in this tag will not block off Beacon beams and allow them to pass through.)_
 
+**- unbreakable_blocks**
+
+_(Any blocks in this tag are considered as blocks that cannot be broken in Survival mode. Any blocks in this tag are also automatically added to the wither_immune and dragon_immune block tags.)_
+
 ## Entity Tags
 
 **- attackable_non_living_entities**
