@@ -1,4 +1,4 @@
-![github_icon](https://i.imgur.com/d93AHLh.png)
+![chrysalis_icon](https://i.imgur.com/d93AHLh.png)
 
 ## **About Chrysalis**
 
