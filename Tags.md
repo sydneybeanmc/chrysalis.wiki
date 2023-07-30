@@ -30,6 +30,14 @@ _(Any equippable items in this tag count as Elytra items.)_
 
 _(Any equippable items in this tag count as Horse Armor items.)_
 
+**- horse_armor**
+
+_(Any equippable items in this tag count as Horse Armor items.)_
+
+**- powder_snow_walkable_items**
+
+_(Any items in this tag that can be equipped in the boots slot will allow for the wearer to walk on Powder Snow.)_
+
 **- filled_bottles**
 
 _(Any items in this tag are considered as Glass Bottles that have fluids in them.)_
@@ -37,6 +45,10 @@ _(Any items in this tag are considered as Glass Bottles that have fluids in them
 **- filled_buckets**
 
 _(Any items in this tag are considered as Buckets that are not empty and contain any fluid or mob.)_
+
+**- fish_buckets**
+
+_(Any items in this tag are counted as buckets with fish mobs in them and will automatically apply to the 'Tactical Fishing' advancement and are automatically added to the filled_buckets tag.)_
 
 **- filled_bowls**
 
