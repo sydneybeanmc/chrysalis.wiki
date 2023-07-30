@@ -154,14 +154,6 @@ _(Items in this tag are considered as Lantern items.)_
 
 _(Items in this tag are considered as Copper Block items.)_
 
-**- waxable_blocks**
-
-_(Items in this tag are considered as blocks that can be waxed with Honeycomb. By default, all of the unwaxed Copper Block variants are in this tag.)_
-
-**- waxed_blocks**
-
-_(Items in this tag are considered as blocks that have been waxed with Honeycomb. By default, all of the waxed Copper Block variants are in this tag.)_
-
 **- glazed_terracotta**
 
 _(Items in this tag are considered as Glazed Terracotta block items.)_
@@ -268,6 +260,14 @@ _(Any blocks in this tag are considered as Concrete Powder blocks.)_
 
 _(Any blocks in this tag are considered as Copper Blocks.)_
 
+**- waxable_blocks**
+
+_(Blocks in this tag are considered as blocks that can be waxed with Honeycomb. By default, all of the unwaxed Copper Block variants are in this tag.)_
+
+**- waxed_blocks**
+
+_(Blocks in this tag are considered as blocks that have been waxed with Honeycomb. By default, all of the waxed Copper Block variants are in this tag.)_
+
 **- furnaces**
 
 _(Any blocks in this tag are considered as Furnace blocks, with Furnaces, Blast Furnaces, and Smokers in the tag by default.)_
@@ -291,6 +291,10 @@ _(Any blocks in this tag will not block off Beacon beams and allow them to pass 
 **- unbreakable_blocks**
 
 _(Any blocks in this tag are considered as blocks that cannot be broken in Survival mode. Any blocks in this tag are also automatically added to the wither_immune and dragon_immune block tags.)_
+
+**- cannot_be_pushed_by_pistons**
+
+_(Any blocks in this tag are unable to be pushed by Pistons or Sticky Pistons.)_
 
 ## Entity Tags
 
