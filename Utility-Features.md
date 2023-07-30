@@ -16,6 +16,7 @@ Items:
 - MobInContainerItem
 - MobInGlassBottleItem
 - MobInPowderSnowBucketItem
+- MobInMilkBucketItem
 
 Models:
 
@@ -30,11 +31,38 @@ Registry Helpers: (Located in RegistryHelpers class.)
 - registerStrongPotionRecipe
 - registerInvertedPotionRecipe
 
+- registerSword
+- registerPickaxe
+- registerAxe
+- registerShovel
+- registerHoe
+- registerHelmet
+- registerChestplate
+- registerLeggings
+- registerBoots
+
+- registerMusicDisc
+- registerSpawnEgg
+
+- registerMobInEmptyBucket
+- registerMobInWaterBucket
+- registerMobInLavaBucket
+- registerMobInPowderSnowBucket
+- registerMobInMilkBucket
+- registerMobInGlassBottle
+
 - registerStoneButton
 - registerWoodenButton
+- registerStonePressurePlate
+- registerWoodenPressurePlate
+- registerFireProofWoodenPressurePlate
 - registerLeaves
 - registerLog
 - registerFireProofLog
+- registerBlastResistantLog
+
+- Default Composter Chance Values
+- Default Furnace Smelting Time Values
 
 - registerCustomLootTable
 
@@ -92,7 +120,7 @@ _(Mobs are now properly affected by the Blindness status effect, which reduces t
 
 **- More Versatile Bucketable Mob Utilities** 
 
-_(The ContainerMob class allows for mobs that integrate it to be picked up in empty Buckets, Lava Buckets, Powder Snow Buckets, and empty Glass Bottles.)_
+_(The ContainerMob class allows for mobs that integrate it to be picked up in empty Buckets, Lava Buckets, Powder Snow Buckets, Milk Buckets, and empty Glass Bottles.)_
 
 **- More Mob Griefing Gamerules**
 
