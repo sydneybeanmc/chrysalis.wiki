@@ -14,9 +14,7 @@ Items:
 - EnchantmentGlintItem
 - ModSmithingTemplateItem
 - MobInContainerItem
-- MobInGlassBottleItem
 - MobInPowderSnowBucketItem
-- MobInMilkBucketItem
 
 Models:
 
@@ -44,12 +42,10 @@ Registry Helpers: (Located in RegistryHelpers class.)
 - registerMusicDisc
 - registerSpawnEgg
 
-- registerMobInEmptyBucket
+- registerMobInContainer
 - registerMobInWaterBucket
 - registerMobInLavaBucket
 - registerMobInPowderSnowBucket
-- registerMobInMilkBucket
-- registerMobInGlassBottle
 
 - registerStoneButton
 - registerWoodenButton
@@ -120,7 +116,7 @@ _(Mobs are now properly affected by the Blindness status effect, which reduces t
 
 **- More Versatile Bucketable Mob Utilities** 
 
-_(The ContainerMob class allows for mobs that integrate it to be picked up in empty Buckets, Lava Buckets, Powder Snow Buckets, Milk Buckets, and empty Glass Bottles.)_
+_(The ContainerMob class is a lot more versatile and allows for mobs that integrate it to be picked up using any item! You can specify the item used to pick up the mob and the item that is returned to you after placing the mob.)_
 
 **- More Mob Griefing Gamerules**
 
