@@ -142,6 +142,14 @@ _(Items in this tag are considered as Lantern items.)_
 
 _(Items in this tag are considered as Copper Block items.)_
 
+**- waxable_blocks**
+
+_(Items in this tag are considered as blocks that can be waxed with Honeycomb. By default, all of the unwaxed Copper Block variants are in this tag.)_
+
+**- waxed_blocks**
+
+_(Items in this tag are considered as blocks that have been waxed with Honeycomb. By default, all of the waxed Copper Block variants are in this tag.)_
+
 **- glazed_terracotta**
 
 _(Items in this tag are considered as Glazed Terracotta block items.)_
