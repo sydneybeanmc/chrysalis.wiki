@@ -30,10 +30,6 @@ _(Any equippable items in this tag count as Elytra items.)_
 
 _(Any equippable items in this tag count as Horse Armor items.)_
 
-**- horse_armor**
-
-_(Any equippable items in this tag count as Horse Armor items.)_
-
 **- powder_snow_walkable_items**
 
 _(Any items in this tag that can be equipped in the boots slot will allow for the wearer to walk on Powder Snow.)_
@@ -70,7 +66,7 @@ _(Any equippable items in this tag will prevent Endermen from aggroing against p
 
 _(Any items in this tag can be fed to Chickens or Parrots.)_
 
-**- soul_sand_blocks**
+**- soul_sand**
 
 _(Any items in this tag are automatically added to the soul_fire_base_blocks item tag.)_
 
@@ -114,14 +110,6 @@ _(Items in this tag can be right-clicked on TNT blocks to ignite them.)_
 
 _(Items in this tag can be right-clicked on Respawn Anchors to charge them.)_
 
-**- glass**
-
-_(Items in this tag are considered as Glass Block items.)_
-
-**- glass_panes**
-
-_(Items in this tag are considered as Glass Pane items.)_
-
 **- poisons_parrots**
 
 _(Any items in this tag will poison and kill Parrots when fed to them.)_
@@ -150,6 +138,10 @@ _(Items in this tag are considered as Torch items.)_
 
 _(Items in this tag are considered as Lantern items.)_
 
+**- campfires**
+
+_(Items in this tag are considered as Campfire items.)_
+
 **- copper_blocks**
 
 _(Items in this tag are considered as Copper Block items.)_
@@ -158,25 +150,53 @@ _(Items in this tag are considered as Copper Block items.)_
 
 _(Items in this tag are considered as Glazed Terracotta block items.)_
 
-**- dusts**
-
-_(Items in this tag are considered as dust items.)_
-
-**- ingots**
-
-_(Items in this tag are considered as ingot items.)_
-
-**- nuggets**
-
-_(Items in this tag are considered as nugget items.)_
-
 **- meats**
 
 _(Items in this tag are considered as meat-type food items.)_
 
+**- containers**
+
+_(Items in this tag are considered as container items for storing items.)_
+
 **- furnaces**
 
 _(Items in this tag are considered as Furnace block items, with Furnaces, Blast Furnaces, and Smokers in the tag by default.)_
+
+**- bricks**
+
+_(Items in this tag are considered as Brick items. By default, Bricks and Nether Bricks are in this tag.)_
+
+**- banner_patterns**
+
+_(Items in this tag are considered as Banner Pattern items used to create Banners in a Loom.)_
+
+**- obsidian**
+
+_(Items in this tag are considered as Obsidian blocks. By default, Obsidian and Crying Obsidian are in this tag.)_
+
+**- purpur**
+
+_(Items in this tag are considered as Purpur Block items.)_
+
+**- prismarine_blocks**
+
+_(Items in this tag are considered as Prismarine Block items.)_
+
+**- amethyst_blocks**
+
+_(Items in this tag are considered as Amethyst related blocks.)_
+
+**- brushable_blocks**
+
+_(Items in this tag are considered as suspicious blocks that can be brushed. By default, Suspicious Sand and Suspicious Gravel are in this tag.)_
+
+**- pressure_plates**
+
+_(Items in this tag are considered as Pressure Plate blocks.)_
+
+**- stone_pressure_plates**
+
+_(Items in this tag are considered as Pressure Plate blocks made of a stone material.)_
 
 ## Block Tags
 
@@ -204,9 +224,9 @@ _(Any block that counts as a container for storing items.)_
 
 _(Any block that End Crystals may be placed on.)_
 
-**- entities_should_walk_around**
+**- mobs_should_walk_around**
 
-_(Entities will pathfind around any blocks in this tag.)_
+_(Mobs will pathfind around any blocks in this tag.)_
 
 **- flying_mob_unsafe_to_land_on**
 
@@ -224,21 +244,13 @@ _(Any blocks in this tag will be mined faster with Shears.)_
 
 _(Any blocks in this tag can be used to make the frames of Nether Portals.)_
 
-**- soul_sand_blocks**
+**- soul_sand**
 
 _(Any block in this tag is automatically added to the soul_fire_base_blocks, soul_speed_blocks, and wither_summon_base_blocks tags.)_
 
 **- unsafe_blocks**
 
 _(Any block in this tag is considered as a hazardous block.)_
-
-**- glass**
-
-_(Any block in this tag is considered as a Glass block.)_
-
-**- glass_panes**
-
-_(Any block in this tag is considered as a Glass Pane block.)_
 
 **- turtle_eggs_can_hatch_on**
 
@@ -296,9 +308,25 @@ _(Any blocks in this tag are considered as blocks that cannot be broken in Survi
 
 _(Any blocks in this tag are unable to be pushed by Pistons or Sticky Pistons.)_
 
-## Entity Tags
+**- obsidian**
 
-**- attackable_non_living_entities**
+_(Any blocks that are related to Obsidian. By default, Obsidian and Crying Obsidian are in this tag.)_
+
+**- purpur**
+
+_(Any blocks that are related to Purpur.)_
+
+**- prismarine_blocks**
+
+_(Any blocks that are related to Prismarine.)_
+
+**- brushable_blocks**
+
+_(Any blocks that can be brushed for loot. By default, Suspicious Sand and Suspicious Gravel are in this tag.)_
+
+## Entity Type Tags
+
+**- attackable_static_entities**
 
 _(Entities in this tag are considered as non-living entities that are able to be damaged in any capacity by players.)_
 
@@ -347,3 +375,13 @@ _(Any entity in this tag is considered as a vehicle.)_
 **- without_mob_spawns**
 
 _(Biomes in this tag are considered as biomes in which most mobs will not spawn. Defaults to mushroom_fields and deep_dark.)_
+
+## Damage Type Tags
+
+**- is_magic**
+
+_(Damage types in this tag count as magic damage.)_
+
+**- is_ranged**
+
+_(Damage types in this tag count as ranged damage. By default, this tag contains the '#minecraft:is_projectile' and 'minecraft:sonic_boom'.)_
