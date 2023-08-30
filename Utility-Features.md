@@ -148,6 +148,16 @@ _(If a mob deals damage using this damage source, the damage will be able to byp
 
 _(If a mob deals damage using this damage source, the damage will be able to bypass shields.)_
 
+## Custom Game Event Types
+
+- entity_flutter
+- entity_puff
+- entity_smash
+
+## Custom Advancement Criteria Triggers
+
+- duplicate_allay
+
 ## Developer Utility Items
 
 **- Heal Item**
@@ -157,6 +167,14 @@ _(When right-clicked with the item, the player's health will be set to the max v
 **- Fill Hunger Item**
 
 _(When right-clicked with the item, the player's hunger bar will be filled up to the max value if not already on the max value.)_
+
+**- Give Resistance Item**
+
+_(When right-clicked with the item, the player will receive the the maximum amplifier of the Resistance effect for an infinite amount of time.)_
+
+**- Clear Effects Item**
+
+_(When right-clicked with the item, all of the player's status effects will be removed.)_
 
 **- Teleport to Spawnpoint Item**
 
