@@ -224,13 +224,9 @@ _(Any block that counts as a container for storing items.)_
 
 _(Any block that End Crystals may be placed on.)_
 
-**- mobs_should_walk_around**
+**- mobs_should_pathfind_around**
 
 _(Mobs will pathfind around any blocks in this tag.)_
-
-**- flying_mob_unsafe_to_land_on**
-
-_(Flying mobs that are able to land will avoid landing on any blocks in this tag.)_
 
 **- mineable/sword**
 
@@ -248,10 +244,6 @@ _(Any blocks in this tag can be used to make the frames of Nether Portals.)_
 
 _(Any block in this tag is automatically added to the soul_fire_base_blocks, soul_speed_blocks, and wither_summon_base_blocks tags.)_
 
-**- unsafe_blocks**
-
-_(Any block in this tag is considered as a hazardous block.)_
-
 **- turtle_eggs_can_hatch_on**
 
 _(Turtle Eggs will be able to hatch on any blocks in this tag and Turtles will also be able to lay their eggs on any blocks in this tag.)_
@@ -263,10 +255,6 @@ _(Any blocks in this tag are considered as mob heads.)_
 **- concrete**
 
 _(Any blocks in this tag are considered as Concrete blocks.)_
-
-**- concrete_powder**
-
-_(Any blocks in this tag are considered as Concrete Powder blocks.)_
 
 **- copper_blocks**
 
