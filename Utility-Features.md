@@ -122,9 +122,9 @@ _(The ContainerMob class is a lot more versatile and allows for mobs that integr
 
 _(The mobGriefing gamerule has been split into four different gamerules for more control over the actions of mobs in your world. These gamerules consist of mobGriefing, passiveGriefing, dragonGriefing, and witherGriefing.)_
 
-**- Explosion Item Decay Gamerule**
+**- Destroy Items in Explosions Gamerule**
 
-_(There is now a new gamerule titled explosionItemDecay, which determines if item entities are destroyed by explosions. By default, this is set to true.)_
+_(There is now a new gamerule titled destroyItemsInExplosions, which determines if item entities are destroyed by explosions. By default, this is set to true.)_
 
 **- Hybrid Walking/Flying Mob Move Control**
 
@@ -147,12 +147,6 @@ _(If a mob deals damage using this damage source, the damage will be able to byp
 **- mob_attack_bypasses_shield**
 
 _(If a mob deals damage using this damage source, the damage will be able to bypass shields.)_
-
-## Custom Game Event Types
-
-- entity_flutter
-- entity_puff
-- entity_smash
 
 ## Custom Advancement Criteria Triggers
 
