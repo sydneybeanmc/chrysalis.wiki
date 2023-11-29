@@ -358,14 +358,14 @@ _(Any mobs that are counted as villager mobs.)_
 
 **- without_mob_spawns**
 
-_(Biomes in this tag are considered as biomes in which most mobs will not spawn. Defaults to mushroom_fields and deep_dark.)_
+_(Biomes in this tag are counted as biomes in which most mobs will not spawn. By default, Mushroom Fields and Deep Dark biomes belong to this tag.)_
 
 ## Damage Type Tags
 
 **- is_magic**
 
-_(Damage types in this tag count as magic damage.)_
+_(Damage types in this tag are counted as magic damage sources.)_
 
 **- is_ranged**
 
-_(Damage types in this tag count as ranged damage. By default, this tag contains the '#minecraft:is_projectile' and 'minecraft:sonic_boom'.)_
+_(Damage types in this tag are counted as ranged damage sources. By default, this tag contains the '#minecraft:is_projectile' and 'minecraft:sonic_boom'.)_
