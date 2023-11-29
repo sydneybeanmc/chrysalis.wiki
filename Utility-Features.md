@@ -11,16 +11,18 @@ Particle Types:
 
 Items:
 
-- EnchantmentGlintItem
-- ModSmithingTemplateItem
+- EnchantedGlintItem
 - MobInContainerItem
 - MobInPowderSnowBucketItem
+- ModSmithingTemplateItem
 
 Models:
 
-- Template models for creating Wall blocks with custom UVs.
-- Template models for creating Button blocks with custom UVs.
-- Template models for creating Petal blocks without the stem being tinted to the biome color.
+- Template models for creating wall blocks with custom UVs.
+- Template models for creating button blocks with custom UVs.
+- Template models for creating petal blocks without the stem being tinted to the biome color.
+- Template models for creating blocks with biome tint.
+- Template models for creating pillar blocks with locked UVs.
 
 Registry Helpers: (Located in RegistryHelpers class.)
 
@@ -45,6 +47,7 @@ Registry Helpers: (Located in RegistryHelpers class.)
 - registerMobInContainer
 - registerMobInWaterBucket
 - registerMobInLavaBucket
+- registerMobInCustomFluidBucket
 - registerMobInPowderSnowBucket
 
 - registerStoneButton
@@ -60,6 +63,10 @@ Registry Helpers: (Located in RegistryHelpers class.)
 - Default Composter Chance Values
 - Default Furnace Smelting Time Values
 
+- isValidBiomeForMobSpawning Check
+- Dimension Checks
+
+- World Generation Property Registries
 - registerCustomLootTable
 
 Misc:
