@@ -306,49 +306,53 @@ _(Any blocks that have been waxed using Honeycomb.)_
 
 ## Entity Type Tags
 
-**- attackable_static_entities**
-
-_(Entities in this tag are considered as non-living entities that are able to be damaged in any capacity by players.)_
-
-**- cannot_ride_boats**
-
-_(Any mobs in this tag will not mount Boats when near them.)_
-
-**- ender**
-
-_(Any mob in this tag is related to Endermen and Endermites and their properties.)_
-
 **- aquatic**
 
-_(Any mob in this tag is considered as a part of the Aquatic family of mobs.)_
+_(Any mobs that are counted as aquatic mobs.)_
 
 **- arthropods**
 
-_(Any mob in this tag is considered as a part of the Arthropod family of mobs.)_
+_(Any mobs that are counted as arthropod mobs.)_
 
-**- villagers**
+**- attackable_static_entities**
 
-_(Any mob in this tag is considered as a part of the Villager family of mobs, which includes Villagers and Wandering Traders by default.)_
+_(Any entities that aren't counted as living entities but are able to be attacked.)_
+
+**- can_spawn_on_leaves**
+
+_(Any mobs that are able to spawn on leaves. By default, Ocelots and Parrots belong to this tag.)_
+
+**- cannot_ride_boats**
+
+_(Any mobs that belong to this tag will not be able to mount boats.)_
+
+**- ender**
+
+_(Any mobs that are counted as ender mobs.)_
+
+**- golems**
+
+_(Any mobs that are counted as golem mobs.)_
 
 **- illagers**
 
-_(Any mob in this tag is considered as a part of the Illager family of mobs.)_
-
-**- piglins**
-
-_(Any mob in this tag is considered as a part of the Piglin family of mobs.)_
-
-**- undead**
-
-_(Any mob in this tag is considered as a part of the Undead family of mobs.)_
-
-**- slimes**
-
-_(Any mob in this tag is considered as a part of the Slime family of mobs, which includes Slimes and Magma Cubes by default.)_
+_(Any mobs that are counted as illager mobs.)_
 
 **- is_vehicle**
 
-_(Any entity in this tag is considered as a vehicle.)_
+_(Any entities that are counted as vehicles. By default, Boats and Minecarts belong to this tag.)_
+
+**- piglins**
+
+_(Any mobs that are counted as piglin mobs.)_
+
+**- slimes**
+
+_(Any mobs that are counted as slime mobs.)_
+
+**- villagers**
+
+_(Any mobs that are counted as villager mobs.)_
 
 ## Biome Tags
 
