@@ -176,7 +176,7 @@ _(Any items that are counted as seeds, which will automatically be able to be fe
 
 **- soul_sand**
 
-_(Any block items that belong to the Soul Sand block set family, which will automatically be counted as a Soul Speed valid block or a Wither summon base block.)_
+_(Any block items that belong to the Soul Sand block set family.)_
 
 **- stone_pressure_plates**
 
