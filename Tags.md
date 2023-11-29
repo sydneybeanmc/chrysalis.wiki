@@ -2,201 +2,197 @@ Chrysalis has a wide variety of tags to help assist with compatibility as well a
 
 ## Item Tags
 
-**- duplicates_allays**
+**- amethyst_blocks**
 
-_(Allays can be interacted with any items in this tag while a Jukebox is playing to duplicate them.)_
-
-**- helmets**
-
-_(Any equippable items in this tag count as Helmet items.)_
-
-**- chestplates**
-
-_(Any equippable items in this tag count as Chestplate items.)_
-
-**- leggings**
-
-_(Any equippable items in this tag count as Leggings items.)_
-
-**- boots**
-
-_(Any equippable items in this tag count as Boots items.)_
-
-**- elytra**
-
-_(Any equippable items in this tag count as Elytra items.)_
-
-**- horse_armor**
-
-_(Any equippable items in this tag count as Horse Armor items.)_
-
-**- powder_snow_walkable_items**
-
-_(Any items in this tag that can be equipped in the boots slot will allow for the wearer to walk on Powder Snow.)_
-
-**- filled_bottles**
-
-_(Any items in this tag are considered as Glass Bottles that have fluids in them.)_
-
-**- filled_buckets**
-
-_(Any items in this tag are considered as Buckets that are not empty and contain any fluid or mob.)_
-
-**- fish_buckets**
-
-_(Any items in this tag are counted as buckets with fish mobs in them and will automatically apply to the 'Tactical Fishing' advancement and are automatically added to the filled_buckets tag.)_
-
-**- filled_bowls**
-
-_(Any items in this tag are considered as Bowls that have food in them.)_
-
-**- piglin_bartering_items**
-
-_(Any items in this tag can be given to Piglins to barter with them.)_
-
-**- piglin_pacifying_armor**
-
-_(Any equippable items in this tag count as armor that makes nearby Piglins neutral.)_
-
-**- protects_against_endermen**
-
-_(Any equippable items in this tag will prevent Endermen from aggroing against players looking at them while worn.)_
-
-**- seeds**
-
-_(Any items in this tag can be fed to Chickens or Parrots.)_
-
-**- soul_sand**
-
-_(Any items in this tag are automatically added to the soul_fire_base_blocks item tag.)_
-
-**- teleporting_foods**
-
-_(Any consumable items that teleport the user when eaten.)_
-
-**- immune_to_damage**
-
-_(Any items in this tag will automatically be immune to most damage sources, not counting damage sources that bypass invulnerability.)_
-
-**- immune_to_despawning**
-
-_(Any items in this tag will never despawn.)_
-
-**- immune_to_explosions**
-
-_(Any items in this tag will be immune to explosion damage sources.)_
-
-**- immune_to_fire**
-
-_(Any items in this tag will be immune to fire damage sources.)_
-
-**- increased_despawn_time**
-
-_(Any items in this tag will take 10 minutes to despawn instead of the usual 5 minutes.)_
-
-**- instruments**
-
-_(Items in this tag are classified as instruments. By default, Goat Horns are in this tag.)_
-
-**- repairs_iron_golems**
-
-_(Items in this tag can be right-clicked onto damaged Iron Golems to heal them.)_
-
-**- tnt_igniters**
-
-_(Items in this tag can be right-clicked on TNT blocks to ignite them.)_
-
-**- charges_respawn_anchors**
-
-_(Items in this tag can be right-clicked on Respawn Anchors to charge them.)_
-
-**- poisons_parrots**
-
-_(Any items in this tag will poison and kill Parrots when fed to them.)_
-
-**- disc_fragments**
-
-_(Items in this tag are considered as Disc Fragment items.)_
-
-**- heads**
-
-_(Items in this tag are considered as mob heads.)_
-
-**- concrete**
-
-_(Items in this tag are considered as Concrete block items.)_
-
-**- concrete_powder**
-
-_(Items in this tag are considered as Concrete Powder block items.)_
-
-**- torches**
-
-_(Items in this tag are considered as Torch items.)_
-
-**- lanterns**
-
-_(Items in this tag are considered as Lantern items.)_
-
-**- campfires**
-
-_(Items in this tag are considered as Campfire items.)_
-
-**- copper_blocks**
-
-_(Items in this tag are considered as Copper Block items.)_
-
-**- glazed_terracotta**
-
-_(Items in this tag are considered as Glazed Terracotta block items.)_
-
-**- meats**
-
-_(Items in this tag are considered as meat-type food items.)_
-
-**- containers**
-
-_(Items in this tag are considered as container items for storing items.)_
-
-**- furnaces**
-
-_(Items in this tag are considered as Furnace block items, with Furnaces, Blast Furnaces, and Smokers in the tag by default.)_
-
-**- bricks**
-
-_(Items in this tag are considered as Brick items. By default, Bricks and Nether Bricks are in this tag.)_
+_(Any block items that belong to the Amethyst block set family.)_
 
 **- banner_patterns**
 
-_(Items in this tag are considered as Banner Pattern items used to create Banners in a Loom.)_
+_(Any items that can be used to add patterns to Banners using a Loom.)_
 
-**- obsidian**
+**- boots**
 
-_(Items in this tag are considered as Obsidian blocks. By default, Obsidian and Crying Obsidian are in this tag.)_
+_(Any items that can be equipped in the feet slot that give armor points to the wearer.)_
 
-**- purpur**
+**- bricks**
 
-_(Items in this tag are considered as Purpur Block items.)_
-
-**- prismarine_blocks**
-
-_(Items in this tag are considered as Prismarine Block items.)_
-
-**- amethyst_blocks**
-
-_(Items in this tag are considered as Amethyst related blocks.)_
+_(Any items that are considered as bricks. By default, Bricks and Nether Bricks belong to this tag.)_
 
 **- brushable_blocks**
 
-_(Items in this tag are considered as suspicious blocks that can be brushed. By default, Suspicious Sand and Suspicious Gravel are in this tag.)_
+_(Any block items that can be brushed for loot. By default, Suspicious Sand and Suspicious Gravel belong to this tag.)_
+
+**- campfires**
+
+_(Any block items that belong to the Campfire block set family. By default, Campfires and Soul Campfires belong to this tag.)_
+
+**- charges_respawn_anchors**
+
+_(Any items that can be used to charge Respawn Anchors when right-clicked on. By default, Glowstone belongs to this tag.)_
+
+**- chestplates**
+
+_(Any items that can be equipped in the body slot that give armor points to the wearer.)_
+
+**- concrete**
+
+_(Any block items that belong to the Concrete block set family.)_
+
+**- concrete_powder**
+
+_(Any block items that belong to the Concrete Powder block set family.)_
+
+**- containers**
+
+_(Any block items that can be used to store items when placed in the world.)_
+
+**- copper_blocks**
+
+_(Any block items that belong to the Copper block set family.)_
+
+**- copper_grates**
+
+_(Any block items that belong to the Copper Grate block set family.)_
+
+**- disc_fragments**
+
+_(Any items that when crafted together, will create a Music Disc.)_
+
+**- duplicates_allays**
+
+_(Any items that can be used to duplicate Allays. By default, Amethyst Shards belong to this tag.)_
+
+**- filled_bottles**
+
+_(Items in this tag are counted as Glass Bottles that are not empty.)_
+
+**- filled_buckets**
+
+_(Items in this tag are counted as Buckets that are not empty.)_
+
+**- fish_buckets**
+
+_(Items in this tag are counted as Buckets that contain a fish mob in them.)_
+
+**- furnaces**
+
+_(Any block items that belong to the Furnace block set family. By default, Furnaces, Smokers, and Blast Furnaces belong to this tag.)_
+
+**- glazed_terracotta**
+
+_(Any block items that belong to the Glazed Terracotta block set family.)_
+
+**- heads**
+
+_(Items in this tag are counted as mob heads.)_
+
+**- helmets**
+
+_(Any items that can be equipped in the head slot that give armor points to the wearer.)_
+
+**- horse_armor**
+
+_(Any items that can be equipped onto Horses to give them armor points.)_
+
+**- immune_to_damage**
+
+_(Items in this tag are immune to all damage sources not counting damage sources that bypass invulnerability.)_
+
+**- immune_to_despawning**
+
+_(Items in this tag will never despawn.)_
+
+**- immune_to_explosions**
+
+_(Items in this tag are immune to explosion-based damage sources.)_
+
+**- immune_to_fire**
+
+_(Items in this tag are immune to fire-based damage sources.)_
+
+**- increased_despawn_time**
+
+_(Items in this tag will take 10 minutes to despawn instead of the usual 5 minutes.)_
+
+**- instruments**
+
+_(Items in this tag are counted as instruments. By default, Goat Horns belong to this tag.)_
+
+**- lanterns**
+
+_(Any block items that belong to the Lantern block set family. By default, Lanterns and Soul Lanterns belong to this tag.)_
+
+**- leggings**
+
+_(Any items that can be equipped in the legs slot that give armor points to the wearer.)_
+
+**- meats**
+
+_(Items in this tag are counted as meat food items, and can be fed to Wolves.)_
+
+**- obsidian**
+
+_(Any block items that belong to the Obsidian block set family. By default, Obsidian and Crying Obsidian belong to this tag.)_
+
+**- piglin_bartering_items**
+
+_(Items in this tag can be used to barter with Piglins. By default, Gold Ingots belong to this tag.)_
+
+**- piglin_pacifying_armor**
+
+_(Any equippable items that can be worn to make Piglins neutral to the wearer. By default, all pieces of Gold Armor belong to this tag.)_
+
+**- poisons_parrots**
+
+_(Any items in this tag will poison and kill Parrots when fed to. By default, Cookies belong to this tag.)_
+
+**- powder_snow_walkable_items**
+
+_(Any items that are equippable in the feet slot to allow for the wearer to walk on Powder Snow without sinking in. By default, Leather Boots belong to this tag.)_
 
 **- pressure_plates**
 
-_(Items in this tag are considered as Pressure Plate blocks.)_
+_(Any block items that are counted as a Pressure Plate.)_
+
+**- prismarine_blocks**
+
+_(Any block items that belong to the Prismarine block set family.)_
+
+**- protects_against_endermen**
+
+_(Any items that are equippable in the head slot that prevents angering Endermen when looked at. By default, Carved Pumpkins belong to this tag.)_
+
+**- purpur**
+
+_(Any block items that belong to the Purpur block set family.)_
+
+**- repairs_iron_golems**
+
+_(Any items that can be used to repair damaged Iron Golems. By default, Iron Golems belong to this tag.)_
+
+**- seeds**
+
+_(Any items that are counted as seeds, which will automatically be able to be fed to Chickens and Parrots.)_
+
+**- soul_sand**
+
+_(Any block items that belong to the Soul Sand block set family, which will automatically be counted as a Soul Speed valid block or a Wither summon base block.)_
 
 **- stone_pressure_plates**
 
-_(Items in this tag are considered as Pressure Plate blocks made of a stone material.)_
+_(Any block items that are counted as a Pressure Plate made from a stone material.)_
+
+**- teleporting_foods**
+
+_(Any items that will teleport the consumer upon being eaten. By default, Chorus Fruit belongs to this tag.)_
+
+**- tnt_igniters**
+
+_(Any items that can be used to ignite TNT. By default, Flint and Steel and Fire Charges belong to this tag.)_
+
+**- torches**
+
+_(Any block items that belong to the Torches block set family. By default, Torches, Soul Torches, and Redstone Torches belong to this tag.)_
 
 ## Block Tags
 
