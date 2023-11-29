@@ -196,117 +196,113 @@ _(Any block items that belong to the Torches block set family. By default, Torch
 
 ## Block Tags
 
+**- allows_beacon_beam_passthrough**
+
+_(Any solid blocks that allow for Beacon beams to pass through them. By default, Bedrock belongs to this tag.)_
+
 **- amethyst_blocks**
 
-_(Any blocks that are related to Amethyst.)_
+_(Any blocks that belong to the Amethyst block set family.)_
 
 **- base_stone_end**
 
-_(Any of the base stone blocks that the End dimension uses in its terrain.)_
-
-**- chorus_plant_can_grow_on**
-
-_(Any blocks that Chorus Plants and Chorus Flowers may be placed on and grown on.)_
-
-**- nether_wart_can_grow_on**
-
-_(Any blocks that Nether Warts may be placed on and grown on.)_
-
-**- containers**
-
-_(Any block that counts as a container for storing items.)_
-
-**- end_crystal_base_blocks**
-
-_(Any block that End Crystals may be placed on.)_
-
-**- mobs_should_pathfind_around**
-
-_(Mobs will pathfind around any blocks in this tag.)_
-
-**- mineable/sword**
-
-_(Any blocks in this tag will be mined faster with Swords.)_
-
-**- mineable/shears**
-
-_(Any blocks in this tag will be mined faster with Shears.)_
-
-**- nether_portal_base_blocks**
-
-_(Any blocks in this tag can be used to make the frames of Nether Portals.)_
-
-**- soul_sand**
-
-_(Any block in this tag is automatically added to the soul_fire_base_blocks, soul_speed_blocks, and wither_summon_base_blocks tags.)_
-
-**- turtle_eggs_can_hatch_on**
-
-_(Turtle Eggs will be able to hatch on any blocks in this tag and Turtles will also be able to lay their eggs on any blocks in this tag.)_
-
-**- heads**
-
-_(Any blocks in this tag are considered as mob heads.)_
-
-**- concrete**
-
-_(Any blocks in this tag are considered as Concrete blocks.)_
-
-**- copper_blocks**
-
-_(Any blocks in this tag are considered as Copper Blocks.)_
-
-**- waxable_blocks**
-
-_(Blocks in this tag are considered as blocks that can be waxed with Honeycomb. By default, all of the unwaxed Copper Block variants are in this tag.)_
-
-**- waxed_blocks**
-
-_(Blocks in this tag are considered as blocks that have been waxed with Honeycomb. By default, all of the waxed Copper Block variants are in this tag.)_
-
-**- furnaces**
-
-_(Any blocks in this tag are considered as Furnace blocks, with Furnaces, Blast Furnaces, and Smokers in the tag by default.)_
-
-**- glazed_terracotta**
-
-_(Any blocks in this tag are considered as Glazed Terracotta blocks.)_
-
-**- torches**
-
-_(Any blocks in this tag are considered as Torch blocks.)_
-
-**- lanterns**
-
-_(Any blocks in this tag are considered as Lantern blocks.)_
-
-**- allows_beacon_beam_passthrough**
-
-_(Any blocks in this tag will not block off Beacon beams and allow them to pass through.)_
-
-**- unbreakable_blocks**
-
-_(Any blocks in this tag are considered as blocks that cannot be broken in Survival mode. Any blocks in this tag are also automatically added to the wither_immune and dragon_immune block tags.)_
-
-**- cannot_be_pushed_by_pistons**
-
-_(Any blocks in this tag are unable to be pushed by Pistons or Sticky Pistons.)_
-
-**- obsidian**
-
-_(Any blocks that are related to Obsidian. By default, Obsidian and Crying Obsidian are in this tag.)_
-
-**- purpur**
-
-_(Any blocks that are related to Purpur.)_
-
-**- prismarine_blocks**
-
-_(Any blocks that are related to Prismarine.)_
+_(Any blocks that are considered as one of the End dimension's base stone blocks. By default, End Stone belongs to this tag.)_
 
 **- brushable_blocks**
 
-_(Any blocks that can be brushed for loot. By default, Suspicious Sand and Suspicious Gravel are in this tag.)_
+_(Any blocks that can be brushed for loot. By default, Suspicious Sand and Suspicious Gravel belong to this tag.)_
+
+**- cannot_be_pushed_by_pistons**
+
+_(Any blocks that are unable to be pushed by Pistons.)_
+
+**- chorus_plant_can_grow_on**
+
+_(Any blocks that Chorus Plants and Chorus Flowers are able to be grown on. By default, any block in the base_stone_end tag belongs to this tag.)_
+
+**- concrete**
+
+_(Any blocks that belong to the Concrete block set family.)_
+
+**- containers**
+
+_(Any blocks that can be used to store items.)_
+
+**- copper_blocks**
+
+_(Any blocks that belong to the Copper block set family.)_
+
+**- copper_grates**
+
+_(Any blocks that belong to the Copper Grate block set family.)_
+
+**- end_crystal_base_blocks**
+
+_(Any blocks that End Crystals are able to be placed on. By default, any type of Obsidian and Bedrock belong to this tag.)_
+
+**- furnaces**
+
+_(Any blocks that belong to the Furnace block set family. By default, Furnaces, Smokers, and Blast Furnaces belong to this tag.)_
+
+**- glazed_terracotta**
+
+_(Any blocks that belong to the Glazed Terracotta block set family.)_
+
+**- heads**
+
+_(Blocks in this tag are counted as mob heads.)_
+
+**- lanterns**
+
+_(Any blocks that belong to the Lantern block set family. By default, Lanterns and Soul Lanterns belong to this tag.)_
+
+**- mobs_should_pathfind_around**
+
+_(Any blocks that certain mobs should avoid while pathfinding.)_
+
+**- nether_portal_base_blocks**
+
+_(Any blocks that can be used as a frame for a Nether Portal. By default, Obsidian belongs to this tag.)_
+
+**- nether_wart_can_grow_on**
+
+_(Any blocks that Nether Warts are able to be grown on. By default, Soul Sand belongs to this tag.)_
+
+**- obsidian**
+
+_(Any blocks that belong to the Obsidian block set family. By default, Obsidian and Crying Obsidian belong to this tag.)_
+
+**- prismarine_blocks**
+
+_(Any blocks that belong to the Prismarine block set family.)_
+
+**- purpur**
+
+_(Any blocks that belong to the Purpur block set family.)_
+
+**- soul_sand**
+
+_(Any blocks that belong to the Soul Sand block set family, which will automatically be counted as a Soul Speed valid block or a Wither summon base block.)_
+
+**- torches**
+
+_(Any blocks that belong to the Torches block set family. By default, Torches, Soul Torches, and Redstone Torches belong to this tag.)_
+
+**- turtle_eggs_can_hatch_on**
+
+_(Any blocks that Turtle Eggs are able to hatch on. By default, any block in the vanilla Sand tag belongs to this tag.)_
+
+**- unbreakable_blocks**
+
+_(Any blocks that are unable to be broken by survival players.)_
+
+**- waxable_blocks**
+
+_(Any blocks that are able to be waxed using Honeycomb to convert into a waxed variant.)_
+
+**- waxed_blocks**
+
+_(Any blocks that have been waxed using Honeycomb.)_
 
 ## Entity Type Tags
 
