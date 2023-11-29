@@ -62,6 +62,10 @@ _(Any items that when crafted together, will create a Music Disc.)_
 
 _(Any items that can be used to duplicate Allays. By default, Amethyst Shards belong to this tag.)_
 
+**- elytra**
+
+_(Any items that are counted as Elytra.)_
+
 **- filled_bottles**
 
 _(Items in this tag are counted as Glass Bottles that are not empty.)_
