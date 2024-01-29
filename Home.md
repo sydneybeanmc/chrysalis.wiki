@@ -8,4 +8,4 @@ Chrysalis is a library mod for [Fabric](https://fabricmc.net) 1.20.4 with built-
 
 Chrysalis can be downloaded from these sources:
 
-* [Modrinth](https://modrinth.com/mod/chrysalis) [Current Version: 0.2.7]
+* [Modrinth](https://modrinth.com/mod/chrysalis) [Current Version: 0.3.0]
