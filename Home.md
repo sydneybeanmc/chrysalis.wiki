@@ -10,7 +10,7 @@ Chrysalis is a library mod for [NeoForge](https://neoforged.net/) 1.21.4 with bu
 
 Chrysalis can be downloaded from these sources:
 
-- [Current Version: 0.5.2]
+- [Current Version: 0.5.3]
 
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chrysalis)
 * [Modrinth](https://modrinth.com/mod/chrysalis)
